@@ -47,4 +47,8 @@ npm run dev
 
 - `POST /api/sum` - Accepts a JSON payload with two numbers and returns their sum.
 
+## Screenshots
 
+![Successful request](Successful%20request%20-%20ilnia.png)
+
+![Error request](Error%20request%20-%20ilnia.png)
